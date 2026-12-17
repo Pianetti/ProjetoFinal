@@ -70,3 +70,12 @@ footer {
   font-size: 0.9rem;
   color: #64748b;
 }
+
+section:hover {
+  border-color: #38bdf8;
+  transition: border-color 0.2s ease;
+}
+
+strong {
+  color: #f8fafc;
+}
